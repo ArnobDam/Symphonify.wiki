@@ -39,6 +39,7 @@
 | `id`  | integer  | not null, primary key |
 | `title` | string | not null |
 | `artist` | string | not null |
+| `song_url` | string | not null, unique |
 
 - `belongs_to playlist`
 
