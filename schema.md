@@ -15,6 +15,7 @@
 - index on `session_token, unique: true`
 - `has_many playlists`
 
+
 ## `playlists`
 
 | column name | data type | details |
@@ -29,6 +30,7 @@
 - index on `creator_id`
 - `belongs_to creator`
 - `has_many songs`
+
 
 ## `songs`
 
