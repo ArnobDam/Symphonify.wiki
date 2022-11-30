@@ -6,7 +6,6 @@ Welcome to the spotify_clone wiki!
 
 + [MVP List](mvp-list)
 + [Schema](schema)
-+ [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
++ [Frontend Routes and Components](frontend-routes-and-components)
++ [Backend Routes](backend-routes)
