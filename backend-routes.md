@@ -16,7 +16,7 @@
 
 ## `playlists`
 
-- `GET /api/playlists` - returns relevant playlists (filtered by data/params (???))
+- `GET /api/playlists` - returns relevant playlists (filtered by data/params?) (???)
 - `GET /api/playlists/:id` - returns specific playlist
 - `POST /api/playlists`- creates a playlist
 - `PATCH /api/playlists/:id` - edits a playlist
