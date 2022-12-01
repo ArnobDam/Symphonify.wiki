@@ -14,6 +14,7 @@
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 - `has_many playlists`
+- `has_many songs`
 
 
 ## `playlists`
@@ -40,10 +41,48 @@
 | `title` | string | not null |
 | `artist` | string | not null |
 | `song_url` | string | not null, unique |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 - `belongs_to playlist`
 
+## `playlist_songs`
 
+| column name | data type | details |
+| ------------ | ------------ | --- |
+| `id`  | integer  | not null, primary key |
+| `playlist_id` | integer | not null, indexed, foreign key |
+| `song_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
+- `playlist_id` references `playlists`
+- `song_id` references `songs`
+- `belongs_to playlist`
+- `belongs_to user`
 
+## `albums`
 
+| column name | data type | details |
+| ------------ | ------------ | --- |
+| `id`  | integer  | not null, primary key |
+| `title` | string | not null |
+| `artist` | string | not null |
+| `year` | integer | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+- `belongs_to artist`
+- `has_many songs`
+
+## `artists`
+
+| column name | data type | details |
+| ------------ | ------------ | --- |
+| `id`  | integer  | not null, primary key |
+| `name` | string | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+- `has_many albums`
+- `has_many songs`
