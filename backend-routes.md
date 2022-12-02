@@ -20,3 +20,13 @@
 - `POST /api/playlists`- creates a playlist
 - `PATCH /api/playlists/:id` - edits a playlist
 - `DELETE /api/chirps/:id` - deletes a specific playlist
+
+## `albums`
+
+- `GET /api/albums` - returns relevant albums (filtered by data/params) 
+- `GET /api/albums/:id` - returns specific album
+
+## `artists`
+
+- `GET /api/artists` - returns relevant albums (filtered by data/params) 
+- `GET /api/artists/:id` - returns specific album
