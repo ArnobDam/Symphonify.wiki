@@ -16,20 +16,19 @@
         id: 1,
         title: "rap music",
         creatorId: 1,
-        songs: [1, 3, 5]
       },
       2: {
         id: 2,
         title: "country music",
         creatorId: 2,
-        songs: [2, 4]
       }
     },
     songs: {
         1: {
            id: 1, 
            title: "Bust Down",
-           artist: "Biggie",
+           artist_id: "Biggie",
+           album: "
            songURL: "bust_down_url"
         },
         2: {
@@ -44,18 +43,13 @@
            artist: "Tupac",
            songURL: "icy_url"
         },
-        4: {
-           id: 4, 
-           title: "Beer and Whiskey",
-           artist: "Cowboy Dan",
-           songURL: "beer_and_whiskey_url"
-        },
-        5: {
-           id: 5, 
-           title: "Draco",
-           artist: "Meek Mill",
-           songURL: "draco_url"
-        },
+    albums: {
+         1: {
+            id: 1,
+            title: "Rap Album"
+            
+         }
+    } 
     }
   },
   ui: {
