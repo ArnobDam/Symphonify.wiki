@@ -39,12 +39,17 @@
 | ------------ | ------------ | --- |
 | `id`  | integer  | not null, primary key |
 | `title` | string | not null |
-| `artist` | string | not null |
+| `artist_id` | integer | not null |
+| `album_id` | integer | not null |
 | `song_url` | string | not null, unique |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+- `artist_id` references `artists`
+- `album_id` references `albums`
 - `belongs_to playlist`
+- `belongs_to album`
+- `belongs_to artist`
 
 ## `playlist_songs`
 
