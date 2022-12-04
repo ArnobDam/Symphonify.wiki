@@ -10,6 +10,7 @@
 
 ## `session`
 
+- `GET /api/session` - retrieve current user
 - `POST /api/session` - log in
 - `DELETE /api/session` - log out
 
