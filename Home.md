@@ -1,8 +1,8 @@
-Welcome to the spotify_clone wiki!
+Welcome to the Symphonify wiki!
 
-# Spotify_clone Proposal
+# Symphonify Proposal
 
-[Spotify_clone Live]() (this link doesn't work yet)
+[Symphonify Live]() (this link doesn't work yet)
 
 + [MVP List](mvp-list)
 + [Schema](schema)
