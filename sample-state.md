@@ -4,11 +4,13 @@
     users: {
       1: {
         id: 1,
-        username: "arnob_dam",       
+        username: "arnob_dam",
+        email: arnob@arnob.com       
       },
       2: {
         id: 2,
         username: "kyle_walker",
+        email: kyle@kyle.com
       }
     },
     playlists: {
