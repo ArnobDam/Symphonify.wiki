@@ -15,57 +15,57 @@
       1: {
         id: 1,
         title: "rap music",
-        creatorId: 1,
+        creatorId: 1
       },
       2: {
         id: 2,
         title: "country music",
-        creatorId: 2,
+        creatorId: 2
       }
     },
     songs: {
         1: {
            id: 1, 
            title: "Bust Down",
-           album_id: 1
+           album_id: 1,
            song_url: "bust_down_url"
         },
         2: {
            id: 2, 
            title: "My Truck",
-           album_id: 2
+           album_id: 2,
            song_url: "my_truck_url"
         },
         3: {
            id: 3, 
            title: "Icy",
-           album_id: 1
+           album_id: 1,
            song_url: "icy_url"
         },
     artists: {
          1: {
             id: 1,
-            name: "Biggie"
+            name: "Biggie",
             artist_photo_url: "biggie_photo_url"
          },
          2: {
             id: 2,
-            name: "Cowboy Dan"
+            name: "Cowboy Dan",
             artist_photo_url: "cowboy_dan_url"
          },
     albums: {
          1: {
             id: 1,
-            title: "Rap Album"
-            artist_id: 1
-            year: 1996
+            title: "Rap Album",
+            artist_id: 1,
+            year: 1996,
             cover_photo_url: "rap_album_cover_url"
          },
          2: {
             id: 2,
-            title: "Country Album"
-            artist_id: 2
-            year: 2010
+            title: "Country Album",
+            artist_id: 2,
+            year: 2010,
             cover_photo_url: "country_album_cover_url"
          }
     } 
