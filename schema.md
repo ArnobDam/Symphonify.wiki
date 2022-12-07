@@ -14,7 +14,7 @@
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 - `has_many playlists`
-- `has_many songs`
+
 
 
 ## `playlists`
