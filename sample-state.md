@@ -17,12 +17,14 @@
       1: {
         id: 1,
         title: "rap music",
-        creatorId: 1
+        creatorId: 1,
+        songs: [1, 3]
       },
       2: {
         id: 2,
         title: "country music",
-        creatorId: 2
+        creatorId: 2,
+        songs: [2]
       }
     },
     songs: {
@@ -44,6 +46,12 @@
            album_id: 1,
            song_url: "icy_url"
         },
+        4: {
+           id: 4, 
+           title: "Violin Solo",
+           album_id: 1,
+           song_url: "violin_solo_url"
+        }
     artists: {
          1: {
             id: 1,
