@@ -27,34 +27,52 @@
         1: {
            id: 1, 
            title: "Bust Down",
-           artist_id: "Biggie",
-           album: "
-           songURL: "bust_down_url"
+           album_id: 1
+           song_url: "bust_down_url"
         },
         2: {
            id: 2, 
            title: "My Truck",
-           artist: "Cowboy Dan",
-           songURL: "my_truck_url"
+           album_id: 2
+           song_url: "my_truck_url"
         },
         3: {
            id: 3, 
            title: "Icy",
-           artist: "Tupac",
-           songURL: "icy_url"
+           album_id: 1
+           song_url: "icy_url"
         },
+    artists: {
+         1: {
+            id: 1,
+            name: "Biggie"
+            artist_photo_url: "biggie_photo_url"
+         },
+         2: {
+            id: 2,
+            name: "Cowboy Dan"
+            artist_photo_url: "cowboy_dan_url"
+         },
     albums: {
          1: {
             id: 1,
             title: "Rap Album"
-            
+            artist_id: 1
+            year: 1996
+            cover_photo_url: "rap_album_cover_url"
+         },
+         2: {
+            id: 2,
+            title: "Country Album"
+            artist_id: 2
+            year: 2010
+            cover_photo_url: "country_album_cover_url"
          }
     } 
     }
   },
   ui: {
-    loading: true/false,
-    modal: true/false
+    loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"]
