@@ -40,17 +40,18 @@
 | `id`  | integer  | not null, primary key |
 | `title` | string | not null |
 | `album_id` | integer | not null |
-| `song_url` | string | not null, unique |
+| `playlist_id` | integer | indexed, foreign key |
+| `song_url` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-- `artist_id` references `artists`
+- `playlist_id` references `playlists`
 - `album_id` references `albums`
 - `belongs_to playlist`
 - `belongs_to album`
 - `has_one artist through album`
 
-## `playlist_songs`
+<!-- ## `playlist_songs`
 
 | column name | data type | details |
 | ------------ | ------------ | --- |
@@ -64,6 +65,7 @@
 - `song_id` references `songs`
 - `belongs_to playlist`
 - `belongs_to user`
+-->
 
 ## `albums`
 
@@ -71,7 +73,7 @@
 | ------------ | ------------ | --- |
 | `id`  | integer  | not null, primary key |
 | `title` | string | not null |
-| `artist_id` | integer | not null |
+| `artist_id` | integer | not null, foreign key |
 | `year` | integer | not null |
 | `cover_photo_url` | string |  |
 | `created_at` | datetime | not null |
@@ -92,4 +94,3 @@
 | `updated_at` | datetime | not null |
 
 - `has_many albums`
-- `has_many songs`
