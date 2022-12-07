@@ -46,21 +46,17 @@
            album_id: 1,
            song_url: "icy_url"
         },
-        4: {
-           id: 4, 
-           title: "Violin Solo",
-           album_id: 1,
-           song_url: "violin_solo_url"
-        }
     artists: {
          1: {
             id: 1,
             name: "Biggie",
-            artist_photo_url: "biggie_photo_url"
+            albums: [1],
+            artist_photo_url: null
          },
          2: {
             id: 2,
             name: "Cowboy Dan",
+            albums: [2],
             artist_photo_url: "cowboy_dan_url"
          },
     albums: {
@@ -69,6 +65,7 @@
             title: "Rap Album",
             artist_id: 1,
             year: 1996,
+            songs: [1, 3],
             cover_photo_url: "rap_album_cover_url"
          },
          2: {
@@ -76,6 +73,7 @@
             title: "Country Album",
             artist_id: 2,
             year: 2010,
+            songs: [2],
             cover_photo_url: "country_album_cover_url"
          }
     } 
