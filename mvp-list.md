@@ -15,7 +15,7 @@ Spotify_clone, a Spotify clone, is a music streaming service, where music can be
 - Users can pause, restart song / rewind to previous song, fast-forward to next track in album/playlist
 - Users are able to adjust the volume
 
-## 4. View Albums (5 days)
+## 4. View Albums & Songs (5 days)
 - Users are able to view and open albums, and play all of the albums' individual tracks
 
 ## 5. CRUD playlists (4 days)
