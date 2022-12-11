@@ -72,14 +72,16 @@
 | column name | data type | details |
 | ------------ | ------------ | --- |
 | `id`  | integer  | not null, primary key |
-| `title` | string | not null |
-| `artist_id` | integer | not null, foreign key |
+| `title` | string | not null, indexed |
+| `artist_id` | integer | not null, indexed, foreign key |
 | `year` | integer | not null |
 | `album_photo_url` | string |  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 - `artist_id` references `artists`
+- index on `artist_id`
+- index on `title`
 - `belongs_to artist`
 - `has_many songs`
 
@@ -88,9 +90,10 @@
 | column name | data type | details |
 | ------------ | ------------ | --- |
 | `id`  | integer  | not null, primary key |
-| `name` | string | not null |
+| `name` | string | not null, indexed |
 | `artist_photo_url` | string |  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+- index on `name`
 - `has_many albums`
