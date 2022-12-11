@@ -66,7 +66,7 @@
             artist_id: 1,
             year: 1996,
             songs: [1, 3],
-            cover_photo_url: "rap_album_cover_url"
+            album_photo_url: "rap_album_cover_url"
          },
          2: {
             id: 2,
@@ -74,7 +74,7 @@
             artist_id: 2,
             year: 2010,
             songs: [2],
-            cover_photo_url: "country_album_cover_url"
+            album_photo_url: "country_album_cover_url"
          }
     } 
     }
