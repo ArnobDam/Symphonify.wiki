@@ -75,7 +75,7 @@
 | `title` | string | not null |
 | `artist_id` | integer | not null, foreign key |
 | `year` | integer | not null |
-| `cover_photo_url` | string |  |
+| `album_photo_url` | string |  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
