@@ -39,14 +39,16 @@
 | ------------ | ------------ | --- |
 | `id`  | integer  | not null, primary key |
 | `title` | string | not null |
-| `album_id` | integer | not null |
+| `album_id` | integer | not null, indexed |
 | `playlist_id` | integer | indexed, foreign key |
 | `song_url` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-- `playlist_id` references `playlists`
 - `album_id` references `albums`
+- `playlist_id` references `playlists`
+- index on `album_id`
+- index on `playlist_id`
 - `belongs_to playlist`
 - `belongs_to album`
 - `has_one artist through album`
