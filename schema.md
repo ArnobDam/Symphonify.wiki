@@ -39,7 +39,7 @@
 | ------------ | ------------ | --- |
 | `id`  | integer  | not null, primary key |
 | `title` | string | not null |
-| `album_id` | integer | not null, indexed |
+| `album_id` | integer | not null, indexed, foreign key |
 | `playlist_id` | integer | indexed, foreign key |
 | `song_url` | string | not null |
 | `created_at` | datetime | not null |
