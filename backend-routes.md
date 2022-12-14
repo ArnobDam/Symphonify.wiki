@@ -20,7 +20,7 @@
 - `GET /api/playlists/:id` - returns specific playlist
 - `POST /api/playlists`- creates a playlist
 - `PATCH /api/playlists/:id` - edits a playlist
-- `DELETE /api/chirps/:id` - deletes a specific playlist
+- `DELETE /api/playlists/:id` - deletes a specific playlist
 
 ## `albums`
 
