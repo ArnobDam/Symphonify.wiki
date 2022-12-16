@@ -2,7 +2,7 @@ Welcome to the Symphonify wiki!
 
 # Symphonify Proposal
 
-[Symphonify Live]() (this link doesn't work yet)
+[Symphonify Live](https://symphonify.onrender.com/)
 
 + [MVP List](mvp-list)
 + [Schema](schema)
